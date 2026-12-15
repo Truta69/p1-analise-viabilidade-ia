@@ -9,8 +9,10 @@
 
 **Qual a entrada?**
 - A entrada esperada é a pergunta feita pelo estudante e documentos que ele possa enviar ao setor da instituição responsável por receber  essas dúvidas e solicitações. As regras da instituição sobre esse assunto, também precisam entrar na janela de contexto.
+
 **Qual resultado esperado?**
 - É uma resposta inicial válida da llm que servirá de base para uma resposta final.
+
 **Uma llm é adequada para essa atividade?**
 - A Ferramenta de IA é boa em organizar as informações recebidas e em gerar textos prontos para revisão humana.
 
@@ -22,6 +24,7 @@
 
 **Existe altenativas mais simples?**
 - Sim. Essa resposta inicial pode ser feita por pessoas se a quantidade de documentos para analisar não for grande,  e se for feita preenchendo tabelas só com os campos vazios.
+
 **Seria necessaria revisão humana?**
 
 - Sim, a revisão humana sempre é necessária, pois o texto da LLM ainda é de responsabilidade da instituição, ou seja, alguém precisa responder pelo texto de resposta.
@@ -41,19 +44,22 @@
 - Enviar informações desatualizadas, mudar datas ou ainda inventar dados.
 
 **Qual seria o impacto desses erros?**
-O aluno agiria de acordo com as respostas recebidas automaticamente, ja que não teriam revisão humana.
+- O aluno agiria de acordo com as respostas recebidas automaticamente, ja que não teriam revisão humana.
 
 **Existe alternativa mais simples?**
 - Sim. Como são questões do dia a dia, uma lista de perguntas frequentes, poderia ser uma alternativa mais simples.
 
 **Seria necessária revisão humana?**
 - Não, e se fosse a solução mais simples, já seria uma intervenção humana.
+
 ### Apoiar decisões sobre revisão de nota, concessão de benefício financeiro ou aplicação de medidas acadêmicas.
+
 **Qual é a entrada?**
 - No pedido do aluno precisa ser incluido a documentação para cada um desses pedidos, como o historico do estudante e as questões com o motivo que ele sustenta para mudar a resposta de uma questão, e as regras da instituição referentes a cada uma dessas demandas. Essas regras deve ser um documento que explica claramente quem tem direito a ajuda financeira e o que um aluno precisa apresentar e o que precisa fazer para conseguir o beneficio.
 
 **Qual resultado é esperado?**
-Uma resposta clara e objetiva que esteja de acordo com as regras da instituição e que seja justa, ou seja observe as regras da instituição e mostre isso na resposta.
+- Uma resposta clara e objetiva que esteja de acordo com as regras da instituição e que seja justa, ou seja observe as regras da instituição e mostre isso na resposta.
+
 **Um LLM é adequado para essa tarefa?**
 - Não, pois uma inteligencia  artificial não pode decidir sobre assuntos centrais na vida dos alunos.
 
@@ -87,7 +93,7 @@ Regulamento de Matrícula - Art. 4º: O envio de documentos pessoais para confir
 
 ### Caso de teste 2: Aluno que pede revisão de nota, sem justificativa. 
 - 2ª pergunta ficticia:
-- Não concordo com minha nota na prova de matemática. O que vocÇes podem fazer a respeito?
+- Não concordo com minha nota na prova de matemática. O que voçês podem fazer a respeito?
 - Resposta:
 > Olá! Entendo sua dúvida sobre a nota de matemática, mas não encontrei documentos anexados aqui para verificar as regras de revisão. Por favor, envie o arquivo para que eu possa ajudar.
 - Análise critica:
