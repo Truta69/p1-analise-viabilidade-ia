@@ -38,7 +38,7 @@
 - Uma resposta direta e objetiva.
 
 **Uma llm é adequada para essa atividade?**
-- Sim, quanto mais simples e mais comum o questionamento, mais indico o uso de uma ia generativa para respostas automaticas.
+- Não, quanto mais simples e mais comum o questionamento, mais recomendado seria uma solução que buscasse um modelo mais tradicional e mais verificável. Então se o problema é simples, a solução deve ser simples também.
 
 **Que erros o modelo poderia conter?**
 - Enviar informações desatualizadas, mudar datas ou ainda inventar dados.
