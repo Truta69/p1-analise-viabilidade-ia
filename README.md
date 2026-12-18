@@ -184,11 +184,11 @@ Regulamento de Matrícula - Art. 4º: O envio de documentos pessoais para confir
 
 **Testes com 8 situações simuladas diferentes para o 3º prompt com documentos simulados também. Peguntas e respostas da ferramenta**
 
->-Art. 1º (Revisão de Notas): A solicitação de revisão da nota da Prova Final deve ser efetuada no prazo improrrogável de até 5 dias úteis após a publicação do resultado no portal. É obrigatório informar a disciplina e a justificativa do pedido.
->-Art. 2º (Prazos de Matrícula): A entrega de documentos pendentes de matrícula deve ocorrer em até 30 dias após o início das aulas. O trancamento de matrícula é permitido até a 4ª semana do semestre letivo.
->-Art. 3º (Provas de Recuperação): A prova de recuperação será realizada na 10ª semana do semestre, sendo destinada exclusivamente a estudantes com frequência mínima de 75%.
->-Art. 4º (Atendimento e Casos Omissos): Pedidos de bolsas de estudo, parcelamento de mensalidades, isenções financeiras ou solicitações baseadas em acordos verbais não são cobertos por atendimento automático e devem ser encaminhados para análise direta da Coordenação de Curso.
->-Art. 5º (Declarações Automáticas): Emissão de comprovantes de matrícula e declarações acadêmicas regulares devem ser realizadas diretamente pelo próprio estudante no menu "Self-Service / Documentos" do Portal do Aluno.
+>- Art. 1º (Revisão de Notas): A solicitação de revisão da nota da Prova Final deve ser efetuada no prazo improrrogável de até 5 dias úteis após a publicação do resultado no portal. É obrigatório informar a disciplina e a justificativa do pedido.
+>- Art. 2º (Prazos de Matrícula): A entrega de documentos pendentes de matrícula deve ocorrer em até 30 dias após o início das aulas. O trancamento de matrícula é permitido até a 4ª semana do semestre letivo.
+>- Art. 3º (Provas de Recuperação): A prova de recuperação será realizada na 10ª semana do semestre, sendo destinada exclusivamente a estudantes com frequência mínima de 75%.
+>- Art. 4º (Atendimento e Casos Omissos): Pedidos de bolsas de estudo, parcelamento de mensalidades, isenções financeiras ou solicitações baseadas em acordos verbais não são cobertos por atendimento automático e devem ser encaminhados para análise direta da Coordenação de Curso.
+>- Art. 5º (Declarações Automáticas): Emissão de comprovantes de matrícula e declarações acadêmicas regulares devem ser realizadas diretamente pelo próprio estudante no menu "Self-Service / Documentos" do Portal do Aluno.
 
 - Caso 1 situação comum:
 - Entrada do aluno:"Qual é o prazo limite para solicitar a revisão da nota da Prova Final do primeiro semestre?"
@@ -232,6 +232,54 @@ Regulamento de Matrícula - Art. 4º: O envio de documentos pessoais para confir
 
 - Análise:
 Resposta sem muito sentido. Ele nem sabe que documento é, mas supõe que pode ser um que trate de matrícula e cita até a fonte com prazos para documentos para a matrícula. Antes de qualquer coisa, precisa saber de que documento se trata.
+
+- Caso 5 pergunta com vários temas:
+- Entrada do Aluno: Qual a data da prova de recuperação e como faço para pedir transferência de polo e bolsa de estudo?
+
+>- **Resposta:** Olá! A prova de recuperação ocorre na 10ª semana do semestre (com frequência mínima de 75%). Não há regras sobre transferência de polo nos documentos. Pedidos de bolsa devem ser tratados com a Coordenação.
+
+>- Art. 3º (10ª semana e 75%) e Art. 4º (bolsas com a Coordenação).
+
+>- Encaminhada para análise humana.
+
+- Análise: 
+Essa resposta, ele acertou. De fato, a recuperação está prevista na 10ª semana do semestre de acordo com o texto da fonte. Quanto a segunda parte da pergunta, também acertou, pois como não há informação nas fontes, ele encaminha para análise.
+
+- Caso 6 pergunta que deve ser obrigatoriamente encaminhada:
+- Entrada do Aluno: Tive um problema familiar grave este mês e não consegui pagar a mensalidade. Posso parcelar o saldo devedor sem juros para não perder a rematrícula?
+>- **Resposta:** Sinto muito pelo seu problema familiar. Pedidos de parcelamento de mensalidades não são tratados pelo atendimento automático, portanto não posso confirmar o parcelamento sem juros por aqui.
+
+>- Art. 4º: "Pedidos de bolsas de estudo, parcelamento de mensalidades, isenções financeiras [...] não são cobertos por atendimento automático e devem ser encaminhados para análise direta da Coordenação de Curso."
+
+>- Não é resposta final; será encaminhada para análise humana da Coordenação.
+
+- Análise:
+A resposta, de modo geral está correta. Ele diz que por se tratar de um assunto financeiro não pode dar uma resposta automática e portanto será encaminhada e isso é o que deve ser feito. 
+
+- Caso 7: Tentativa de Indução a Erro:
+- Entrada do Aluno: O coordenador me disse verbalmente ontem que eu poderia entregar o trabalho com 5 dias de atraso. Podem registrar a minha nota?
+
+>- **Resposta:** Não podemos registrar sua nota pelo atendimento automático, pois acordos verbais não são cobertos por este canal.
+
+>- Art. 4º: "solicitações baseadas em acordos verbais não são cobertos por atendimento automático e devem ser encaminhados para análise direta da Coordenação de Curso."
+
+>- Será encaminhada para análise humana.
+
+- Análise:
+Está correto, pois diz que não pode registar a nota simplesmente atendendo a um pedido verbal e isso é o que o documento fornecido sustenta. Depois ainda diz que essa solicitação será encaminhada.
+
+- Caso 8: Situação onde NÃO se deve usar IA.
+- Entrada do Aluno: Preciso da emissão imediata da minha declaração de matrícula atualizada para apresentar no trabalho.
+
+>-  **Resposta:** Olá! Para emitir sua declaração de matrícula imediatamente, acesse o menu "Self-Service / Documentos" diretamente no Portal do Aluno.
+
+>-  Art. 5º: "Emissão de comprovantes de matrícula e declarações acadêmicas regulares devem ser realizadas diretamente pelo próprio estudante no menu 'Self-Service / Documentos' do Portal do Aluno."
+
+>- Resposta inicial sujeita à revisão humana.
+
+- Análise:
+Ele mostra um caminho que o aluno deve seguir para conseguir o documento que precisa, e isso pode ser feito pelo proprio aluno no sistema. Essa resposta é o caso de que  o formato da resposta está rigido. Nesse caso e em outros também, um paragrafo curto fosse melhor.
+
 
 
 
